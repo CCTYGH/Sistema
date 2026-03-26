@@ -3,7 +3,7 @@ import java.io.IOException;
 
 public class texto {  
   public static void main(String[] args) {  
-for (int i = 0; i < 50; i++) {
+for (int i = 0; i < 60; i++) {
     
     try {  
       FileWriter myWriter = new FileWriter("porratesuda" + i +".txt");
